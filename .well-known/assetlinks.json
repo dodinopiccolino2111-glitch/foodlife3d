@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "it.foodlife3d.twa",
+    "sha256_cert_fingerprints": ["1F:B5:7B:2A:E7:3E:6F:1C:C0:BF:37:83:66:FE:03:89:82:71:7A:E0:7B:72:1E:EC:BB:9A:DF:43:2C:1C:A8:C0"]
+  }
+}]
